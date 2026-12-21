@@ -1,0 +1,17 @@
+{
+ "name": "wsl_flyingsquid",
+ "group": "WSL_A",
+ "stage": "S-fit",
+ "verdict": "pass",
+ "reason": "above majority vote",
+ "metric": "test accuracy (binary)",
+ "value": 0.7337,
+ "chance": 0.7272,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.0,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-22 08:09",
+ "notes": "FlyingSquid (Fu et al. 2020): closed-form LF accuracies by the triplet method on non-abstaining votes (mean over triplets), naive-Bayes posterior; 7333 unlabelled / 1851 test crops; given LFs: coverage 0.47, accuracies 0.44-0.81; end model on 7313 crops with votes; seed 777"
+}
